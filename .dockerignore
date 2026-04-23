@@ -1,0 +1,8 @@
+.env
+.env.*
+.git
+.gitignore
+.venv
+.verify-venv
+__pycache__
+runtime

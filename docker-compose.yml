@@ -1,0 +1,9 @@
+services:
+  tw-futures-ticker:
+    build: .
+    container_name: tw-futures-ticker
+    restart: unless-stopped
+    env_file:
+      - .env
+    volumes:
+      - ./runtime:/app/runtime
